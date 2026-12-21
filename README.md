@@ -48,6 +48,8 @@ Timeline, from the history of the author's working repository (first commit of e
 | Supplementary models (`models/B/09_supplementary.R`) | `models/B/09_supplementary.R` | 2026-10-23 10:11 (`8f6785e`) |
 | Plan of the additional (post hoc) analyses (`papers/B/envres/analysis_plan_addendum.md`) | `papers/B/envres/analysis_plan_addendum.md` | 2026-11-25 09:53 (`e60b3e9`) |
 | Additional analyses (`models/B/13_additional.R`) | `models/B/13_additional.R` | 2026-11-25 09:58 (`470e52e`) |
+| Plan of the development analyses (`papers/B/development/analysis_plan_development.md`) | `papers/B/development/analysis_plan_development.md` | 2026-12-21 19:44 (`213bbfe`) |
+| Development analyses (`models/B/14_development.R`) | `models/B/14_development.R` | 2026-12-21 19:51 (`d56c6e1`) |
 
 Contract amendments of 2026-10-23 (each a section of `papers/B/results_keys.md`; commits of the working repository, IST):
 
@@ -74,12 +76,12 @@ docs/superpowers/specs/         2026-10-22-paper-b-nfhs-child-health-design.md
                                 # design specification, 2026-10-22
 models/                         .Rprofile, DESCRIPTION, renv.lock, setup.R
                                 # renv lock file and setup, R 4.5.3
-models/B/                       15 files
-                                # R analysis of this study: run_all.R and steps 01-12; 13_additional.R (additional analyses)
+models/B/                       16 files
+                                # R analysis of this study: run_all.R and steps 01-12; 13_additional.R and 14_development.R (additional analyses)
 models/B/R/                     display.R, fe.R, io.R, prep.R
                                 # helpers: fixed-effects fits, data preparation, input/output
-models/B/py/                    conception_shift.py, maternal_height.py
-                                # conception-shift exposure windows and mother's height extraction, Python
+models/B/py/                    conception_shift.py, development_vars.py, maternal_height.py
+                                # conception-shift exposure windows; mother's height and development-variable extraction, Python
 models/common/R/                8 files
                                 # shared R functions: results formatting, mediation and others
 models/common/tests/            run.R
@@ -88,6 +90,8 @@ models/common/tests/testthat/   14 files
 models/renv/                    .gitignore, activate.R, settings.json
 papers/B/                       results.json, results_keys.md
                                 # every reported number, and the results contract
+papers/B/development/           analysis_plan_development.md, development_models.csv, results_development.json
+                                # development analyses (post hoc, version 1.2.0): plan, results and model table
 papers/B/envres/                additional_models.csv, analysis_plan_addendum.md, results_additional.json
                                 # additional (post hoc) analyses: plan, results and model table
 papers/B/figures/               make_figures.py
@@ -174,6 +178,16 @@ Requirements: Python 3.10 or later (tested with 3.14), R 4.5.3, and the four DHS
    ```
 
    `B/13_additional.R` writes `papers/B/envres/results_additional.json` (keys `B.x.*`) and the aggregate table `papers/B/envres/additional_models.csv`. It does not change any pre-specified result.
+
+7. **Development analyses (version 1.2.0; not pre-specified).** Effect modification by agricultural livelihood (district agrarian share from the state-module occupation questions, agricultural household, rural residence), drought severity (trimester SPI-3 categories; number of dry windows in the first 1,000 days), maternal pathways (body mass index, antenatal visits, facility delivery) and a diagnosis of the failed post-birth heat placebo (selection into the weighed sample, card or recall, recall interval, interview season, heaping). Their plan, with decision rules, is `papers/B/development/analysis_plan_development.md`, committed before any of these models was fitted (see the timeline above). The extra variables (`v705`, `v717`, `v445`, `v213`, `m14`, `m15` and the state-module weights) are read from the DHS children's recode files into the git-ignored `data/external/nfhs_subset/development_vars.parquet`:
+
+   ```
+   python -I models/B/py/development_vars.py
+   cd models
+   Rscript B/14_development.R
+   ```
+
+   `B/14_development.R` writes `papers/B/development/results_development.json` (keys `B.dev.*`) and the aggregate table `papers/B/development/development_models.csv`. It does not change any pre-specified result.
 
 **Tests.** `python -m pytest` runs the pipeline tests on synthetic data (tests that need the DHS files are marked `nfhs` and deselected by default; `-m nfhs` runs them). `cd models && Rscript common/tests/run.R` runs the R testthat suite.
 

@@ -1,0 +1,470 @@
+{
+  "B.dev.d1a.bw.T1_dry": {
+    "value": 0.396847701199794,
+    "display": "0.4 (95% CI −2.6 to 3.4)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight: interaction T1_dry:agr_z, g per SPI unit per SD of district agrarian share; lo=-2.60273 hi=3.39642"
+  },
+  "B.dev.d1a.bw.T2_dry": {
+    "value": 0.491902326952323,
+    "display": "0.5 (95% CI −2.7 to 3.7)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight: interaction T2_dry:agr_z, g per SPI unit per SD of district agrarian share; lo=-2.70077 hi=3.68457"
+  },
+  "B.dev.d1a.bw.T3_dry": {
+    "value": -1.38747498334824,
+    "display": "−1.4 (95% CI −4.7 to 1.9)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight: interaction T3_dry:agr_z, g per SPI unit per SD of district agrarian share; lo=-4.66127 hi=1.88632"
+  },
+  "B.dev.d1a.bw.p10.T2_dry.per_iqr": {
+    "value": -1.28901253330917,
+    "display": "−1.3 (95% CI −8.2 to 5.6)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g) per IQR of T2_dry at the p10 of agrarian share; lo=-8.15875 hi=5.58072"
+  },
+  "B.dev.d1a.bw.p10.T3_dry.per_iqr": {
+    "value": -0.879427041793588,
+    "display": "−0.9 (95% CI −8.5 to 6.7)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g) per IQR of T3_dry at the p10 of agrarian share; lo=-8.45701 hi=6.69816"
+  },
+  "B.dev.d1a.bw.p90.T2_dry.per_iqr": {
+    "value": 0.277077348205213,
+    "display": "0.3 (95% CI −5.8 to 6.4)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g) per IQR of T2_dry at the p90 of agrarian share; lo=-5.83823 hi=6.39239"
+  },
+  "B.dev.d1a.bw.p90.T3_dry.per_iqr": {
+    "value": -5.30283410945407,
+    "display": "−5.3 (95% CI −11.6 to 1.0)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g) per IQR of T3_dry at the p90 of agrarian share; lo=-11.6066 hi=1.0009"
+  },
+  "B.dev.d1a.haz.dry1000": {
+    "value": 0.00555358092030561,
+    "display": "0.006 (95% CI −0.031 to 0.042)",
+    "script": "models/B/14_development.R",
+    "description": "HAZ 24-59 m: interaction dry1000 x agrarian share, z per SPI unit per SD; lo=-0.0305311 hi=0.0416383"
+  },
+  "B.dev.d1a.haz.p10.per_iqr": {
+    "value": -0.00370516549888899,
+    "display": "−0.004 (95% CI −0.038 to 0.031)",
+    "script": "models/B/14_development.R",
+    "description": "HAZ 24-59 m per IQR of 1,000-day dryness at the p10 of agrarian share; lo=-0.0382972 hi=0.0308868"
+  },
+  "B.dev.d1a.haz.p90.per_iqr": {
+    "value": 0.00441066403806282,
+    "display": "0.004 (95% CI −0.024 to 0.033)",
+    "script": "models/B/14_development.R",
+    "description": "HAZ 24-59 m per IQR of 1,000-day dryness at the p90 of agrarian share; lo=-0.0238348 hi=0.0326561"
+  },
+  "B.dev.d1a.n.bw": {
+    "value": 373139,
+    "display": "373,139",
+    "script": "models/B/14_development.R",
+    "description": "n, D1a birth weight"
+  },
+  "B.dev.d1a.n.districts": {
+    "value": 662,
+    "display": "662",
+    "script": "models/B/14_development.R",
+    "description": "districts with an agrarian share"
+  },
+  "B.dev.d1a.n.dropped.bw": {
+    "value": 625,
+    "display": "625",
+    "script": "models/B/14_development.R",
+    "description": "birth-weight children in districts without an agrarian share (< 30 state-module children)"
+  },
+  "B.dev.d1a.n.haz": {
+    "value": 247704,
+    "display": "247,704",
+    "script": "models/B/14_development.R",
+    "description": "n, D1a HAZ"
+  },
+  "B.dev.d1a.rule.bw": {
+    "value": "not supported",
+    "display": "not supported",
+    "script": "models/B/14_development.R",
+    "description": "D1a rule, birth weight: T2 or T3 interaction < 0, CI excludes 0"
+  },
+  "B.dev.d1a.rule.haz": {
+    "value": "not supported",
+    "display": "not supported",
+    "script": "models/B/14_development.R",
+    "description": "D1a rule, HAZ 24-59 m: interaction < 0, CI excludes 0"
+  },
+  "B.dev.d1a.share.p10": {
+    "value": 0.106574357955599,
+    "display": "11%",
+    "script": "models/B/14_development.R",
+    "description": "agrarian share at the children-weighted 10th percentile, %"
+  },
+  "B.dev.d1a.share.p90": {
+    "value": 0.564542548645971,
+    "display": "56%",
+    "script": "models/B/14_development.R",
+    "description": "agrarian share at the children-weighted 90th percentile, %"
+  },
+  "B.dev.d1a.share.sd": {
+    "value": 0.166912750063617,
+    "display": "16.7",
+    "script": "models/B/14_development.R",
+    "description": "SD of agrarian share (percentage points), birth-weight children"
+  },
+  "B.dev.d1b.bw.T2_dry": {
+    "value": 12.4082959919626,
+    "display": "12.4 (95% CI −1.0 to 25.8)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight: interaction T2_dry:agri_hh g per SPI unit; lo=-0.99705 hi=25.8136"
+  },
+  "B.dev.d1b.bw.T3_dry": {
+    "value": -4.68973797698914,
+    "display": "−4.7 (95% CI −17.8 to 8.5)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight: interaction T3_dry:agri_hh g per SPI unit; lo=-17.8309 hi=8.45143"
+  },
+  "B.dev.d1b.haz.dry1000": {
+    "value": -0.0570568507473794,
+    "display": "−0.057 (95% CI −0.152 to 0.038)",
+    "script": "models/B/14_development.R",
+    "description": "HAZ 24-59 m: interaction dry1000 x agricultural household; lo=-0.151631 hi=0.0375176"
+  },
+  "B.dev.d1b.n.bw": {
+    "value": 60719,
+    "display": "60,719",
+    "script": "models/B/14_development.R",
+    "description": "n, D1b birth weight (state module)"
+  },
+  "B.dev.d1b.n.haz": {
+    "value": 40016,
+    "display": "40,016",
+    "script": "models/B/14_development.R",
+    "description": "n, D1b HAZ (state module)"
+  },
+  "B.dev.d1b.share_agri": {
+    "value": 0.322046854619971,
+    "display": "32%",
+    "script": "models/B/14_development.R",
+    "description": "share of state-module birth-weight children in agricultural households, %"
+  },
+  "B.dev.d1c.bw.T2_dry": {
+    "value": 0.74654746388345,
+    "display": "0.7 (95% CI −7.4 to 8.9)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight: interaction T2_dry:rural g per SPI unit; lo=-7.39358 hi=8.88668"
+  },
+  "B.dev.d1c.bw.T3_dry": {
+    "value": 0.731435828746955,
+    "display": "0.7 (95% CI −6.1 to 7.6)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight: interaction T3_dry:rural g per SPI unit; lo=-6.1409 hi=7.60378"
+  },
+  "B.dev.d1c.haz.dry1000": {
+    "value": -0.000243921565155847,
+    "display": "0.000 (95% CI −0.071 to 0.071)",
+    "script": "models/B/14_development.R",
+    "description": "HAZ 24-59 m: interaction dry1000 x rural; lo=-0.0712836 hi=0.0707957"
+  },
+  "B.dev.d2a.T1_mod": {
+    "value": -0.0752113672300824,
+    "display": "−0.1 (95% CI −10.7 to 10.6)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g), T1_mod vs near-normal SPI-3; lo=-10.7455 hi=10.5951"
+  },
+  "B.dev.d2a.T1_sev": {
+    "value": -9.11859392421987,
+    "display": "−9.1 (95% CI −22.1 to 3.9)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g), T1_sev vs near-normal SPI-3; lo=-22.1205 hi=3.88332"
+  },
+  "B.dev.d2a.T1_wet": {
+    "value": -7.52269614845352,
+    "display": "−7.5 (95% CI −17.6 to 2.5)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g), T1_wet vs near-normal SPI-3; lo=-17.5762 hi=2.5308"
+  },
+  "B.dev.d2a.T2_mod": {
+    "value": 11.6555867000304,
+    "display": "11.7 (95% CI 2.2–21.1)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g), T2_mod vs near-normal SPI-3; lo=2.23846 hi=21.0727"
+  },
+  "B.dev.d2a.T2_sev": {
+    "value": -2.60038293179703,
+    "display": "−2.6 (95% CI −15.2 to 10.0)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g), T2_sev vs near-normal SPI-3; lo=-15.2173 hi=10.0165"
+  },
+  "B.dev.d2a.T2_wet": {
+    "value": 3.30579968004356,
+    "display": "3.3 (95% CI −4.8 to 11.4)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g), T2_wet vs near-normal SPI-3; lo=-4.83281 hi=11.4444"
+  },
+  "B.dev.d2a.T3_mod": {
+    "value": 2.83353115488892,
+    "display": "2.8 (95% CI −7.1 to 12.8)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g), T3_mod vs near-normal SPI-3; lo=-7.08622 hi=12.7533"
+  },
+  "B.dev.d2a.T3_sev": {
+    "value": -9.92942921054629,
+    "display": "−9.9 (95% CI −23.5 to 3.7)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g), T3_sev vs near-normal SPI-3; lo=-23.5174 hi=3.65852"
+  },
+  "B.dev.d2a.T3_wet": {
+    "value": 8.31846780031771,
+    "display": "8.3 (95% CI −0.7 to 17.3)",
+    "script": "models/B/14_development.R",
+    "description": "birth weight (g), T3_wet vs near-normal SPI-3; lo=-0.694605 hi=17.3315"
+  },
+  "B.dev.d2a.n": {
+    "value": 373764,
+    "display": "373,764",
+    "script": "models/B/14_development.R",
+    "description": "n, D2a"
+  },
+  "B.dev.d2a.rule": {
+    "value": "not detected",
+    "display": "not detected",
+    "script": "models/B/14_development.R",
+    "description": "D2a rule: T2 or T3 severe-deficit coefficient < 0, CI excludes 0"
+  },
+  "B.dev.d2a.share.T1_mod": {
+    "value": 0.0871255262359868,
+    "display": "8.7%",
+    "script": "models/B/14_development.R",
+    "description": "weighted share of birth-weight children, T1 _mod"
+  },
+  "B.dev.d2a.share.T1_sev": {
+    "value": 0.0459119033010047,
+    "display": "4.6%",
+    "script": "models/B/14_development.R",
+    "description": "weighted share of birth-weight children, T1 _sev"
+  },
+  "B.dev.d2a.share.T2_mod": {
+    "value": 0.0870620810458661,
+    "display": "8.7%",
+    "script": "models/B/14_development.R",
+    "description": "weighted share of birth-weight children, T2 _mod"
+  },
+  "B.dev.d2a.share.T2_sev": {
+    "value": 0.045556132256911,
+    "display": "4.6%",
+    "script": "models/B/14_development.R",
+    "description": "weighted share of birth-weight children, T2 _sev"
+  },
+  "B.dev.d2a.share.T3_mod": {
+    "value": 0.0888478874463355,
+    "display": "8.9%",
+    "script": "models/B/14_development.R",
+    "description": "weighted share of birth-weight children, T3 _mod"
+  },
+  "B.dev.d2a.share.T3_sev": {
+    "value": 0.0470560729558359,
+    "display": "4.7%",
+    "script": "models/B/14_development.R",
+    "description": "weighted share of birth-weight children, T3 _sev"
+  },
+  "B.dev.d2b.rule": {
+    "value": "not detected",
+    "display": "not detected",
+    "script": "models/B/14_development.R",
+    "description": "D2b rule: two-or-more coefficient < 0, CI excludes 0"
+  },
+  "B.dev.d2b.share.win2": {
+    "value": 0.127856714426911,
+    "display": "12.8%",
+    "script": "models/B/14_development.R",
+    "description": "weighted share with two or more dry windows, %"
+  },
+  "B.dev.d2b.win1": {
+    "value": -0.0328575039941874,
+    "display": "−0.033 (95% CI −0.058 to −0.008)",
+    "script": "models/B/14_development.R",
+    "description": "HAZ 24-59 m, one dry window vs none; lo=-0.0576471 hi=-0.00806788"
+  },
+  "B.dev.d2b.win2": {
+    "value": -0.0302021536832215,
+    "display": "−0.030 (95% CI −0.064 to 0.003)",
+    "script": "models/B/14_development.R",
+    "description": "HAZ 24-59 m, two or more dry windows vs none; lo=-0.063602 hi=0.00319765"
+  },
+  "B.dev.d3a.bmi.per_iqr": {
+    "value": 0.0137945310921018,
+    "display": "0.01 (95% CI −0.03 to 0.05)",
+    "script": "models/B/14_development.R",
+    "description": "mother's BMI (kg/m2) per IQR of 12-month dryness before interview; lo=-0.0270474 hi=0.0546365"
+  },
+  "B.dev.d3a.n": {
+    "value": 316930,
+    "display": "316,930",
+    "script": "models/B/14_development.R",
+    "description": "n mothers, D3a"
+  },
+  "B.dev.d3b.anc.T1_dry.per_iqr": {
+    "value": -0.00927709484877076,
+    "display": "−0.01 (95% CI −0.04 to 0.02)",
+    "script": "models/B/14_development.R",
+    "description": "antenatal visits per IQR of T1_dry; lo=-0.0420712 hi=0.023517"
+  },
+  "B.dev.d3b.anc.T2_dry.per_iqr": {
+    "value": -0.00324580173715446,
+    "display": "0.00 (95% CI −0.04 to 0.03)",
+    "script": "models/B/14_development.R",
+    "description": "antenatal visits per IQR of T2_dry; lo=-0.0350969 hi=0.0286053"
+  },
+  "B.dev.d3b.anc.T3_dry.per_iqr": {
+    "value": -0.0235814579896323,
+    "display": "−0.02 (95% CI −0.05 to 0.01)",
+    "script": "models/B/14_development.R",
+    "description": "antenatal visits per IQR of T3_dry; lo=-0.0548079 hi=0.00764498"
+  },
+  "B.dev.d3b.n": {
+    "value": 342091,
+    "display": "342,091",
+    "script": "models/B/14_development.R",
+    "description": "n, D3b"
+  },
+  "B.dev.d3c.fac.T1_dry.per_iqr": {
+    "value": -0.107792284637725,
+    "display": "−0.11 (95% CI −0.40 to 0.19)",
+    "script": "models/B/14_development.R",
+    "description": "facility delivery, percentage points per IQR of T1_dry; lo=-0.40384 hi=0.188255"
+  },
+  "B.dev.d3c.fac.T2_dry.per_iqr": {
+    "value": -0.235769339408343,
+    "display": "−0.24 (95% CI −0.51 to 0.04)",
+    "script": "models/B/14_development.R",
+    "description": "facility delivery, percentage points per IQR of T2_dry; lo=-0.507326 hi=0.0357875"
+  },
+  "B.dev.d3c.fac.T3_dry.per_iqr": {
+    "value": -0.203001910966436,
+    "display": "−0.20 (95% CI −0.45 to 0.05)",
+    "script": "models/B/14_development.R",
+    "description": "facility delivery, percentage points per IQR of T3_dry; lo=-0.451652 hi=0.0456483"
+  },
+  "B.dev.d3c.n": {
+    "value": 467319,
+    "display": "467,319",
+    "script": "models/B/14_development.R",
+    "description": "n, D3c"
+  },
+  "B.dev.d4.card.at1": {
+    "value": 16.29005896653,
+    "display": "16.3 (95% CI 5.8–26.8)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat when bw_card_n = 1 (g per 1 C); lo=5.7633 hi=26.8168"
+  },
+  "B.dev.d4.card.ix": {
+    "value": 2.21522031529007,
+    "display": "2.2 (95% CI −8.1 to 12.5)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat interaction with bw_card_n (g per 1 C); lo=-8.09932 hi=12.5298"
+  },
+  "B.dev.d4.card.ref": {
+    "value": 14.07483865124,
+    "display": "14.1 (95% CI 3.6–24.6)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat when bw_card_n = 0 (g per 1 C); lo=3.57224 hi=24.5774"
+  },
+  "B.dev.d4.card.rule": {
+    "value": "not implicated",
+    "display": "not implicated",
+    "script": "models/B/14_development.R",
+    "description": "D4b-d rule: interaction CI excludes 0"
+  },
+  "B.dev.d4.recall.at1": {
+    "value": 11.6823481194726,
+    "display": "11.7 (95% CI 1.2–22.1)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat when age2459 = 1 (g per 1 C); lo=1.24285 hi=22.1218"
+  },
+  "B.dev.d4.recall.ix": {
+    "value": -11.7217258032467,
+    "display": "−11.7 (95% CI −27.3 to 3.8)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat interaction with age2459 (g per 1 C); lo=-27.2732 hi=3.82978"
+  },
+  "B.dev.d4.recall.ref": {
+    "value": 23.4040739227193,
+    "display": "23.4 (95% CI 9.7–37.1)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat when age2459 = 0 (g per 1 C); lo=9.73679 hi=37.0714"
+  },
+  "B.dev.d4.recall.rule": {
+    "value": "not implicated",
+    "display": "not implicated",
+    "script": "models/B/14_development.R",
+    "description": "D4b-d rule: interaction CI excludes 0"
+  },
+  "B.dev.d4.season.at1": {
+    "value": 10.3777445865849,
+    "display": "10.4 (95% CI −2.5 to 23.2)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat when hot_interview = 1 (g per 1 C); lo=-2.46895 hi=23.2244"
+  },
+  "B.dev.d4.season.ix": {
+    "value": -8.0904497926635,
+    "display": "−8.1 (95% CI −21.8 to 5.6)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat interaction with hot_interview (g per 1 C); lo=-21.8164 hi=5.63548"
+  },
+  "B.dev.d4.season.ref": {
+    "value": 18.4681943792488,
+    "display": "18.5 (95% CI 8.2–28.8)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat when hot_interview = 0 (g per 1 C); lo=8.17789 hi=28.7585"
+  },
+  "B.dev.d4.season.rule": {
+    "value": "not implicated",
+    "display": "not implicated",
+    "script": "models/B/14_development.R",
+    "description": "D4b-d rule: interaction CI excludes 0"
+  },
+  "B.dev.d4a.n": {
+    "value": 397572,
+    "display": "397,572",
+    "script": "models/B/14_development.R",
+    "description": "n, D4a"
+  },
+  "B.dev.d4a.rule": {
+    "value": "not implicated",
+    "display": "not implicated",
+    "script": "models/B/14_development.R",
+    "description": "D4a rule: CI excludes 0"
+  },
+  "B.dev.d4a.sel": {
+    "value": 0.783357991780311,
+    "display": "0.78 (95% CI −0.49 to 2.06)",
+    "script": "models/B/14_development.R",
+    "description": "probability birth weight reported, percentage points per 1 C of post-birth heat; lo=-0.491135 hi=2.05785"
+  },
+  "B.dev.d4e.n": {
+    "value": 99567,
+    "display": "99,567",
+    "script": "models/B/14_development.R",
+    "description": "n, D4e"
+  },
+  "B.dev.d4e.placebo": {
+    "value": 16.3666523180029,
+    "display": "16.4 (95% CI 2.9–29.8)",
+    "script": "models/B/14_development.R",
+    "description": "placebo heat, birth weights not at a multiple of 500 g (g per 1 C); lo=2.90559 hi=29.8277"
+  },
+  "B.dev.d4e.rule": {
+    "value": "not implicated",
+    "display": "not implicated",
+    "script": "models/B/14_development.R",
+    "description": "D4e rule: |est| < 7.65 g and CI includes 0"
+  },
+  "B.dev.d4e.share_heaped": {
+    "value": 0.673764509547545,
+    "display": "67.4%",
+    "script": "models/B/14_development.R",
+    "description": "weighted share of birth weights at a multiple of 500 g, %"
+  }
+}
